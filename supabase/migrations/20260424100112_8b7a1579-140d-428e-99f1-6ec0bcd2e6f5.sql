@@ -1,0 +1,3 @@
+ALTER TABLE public.question_options RENAME CONSTRAINT dr_question_options_question_id_fkey TO question_options_question_id_fkey;
+ALTER TABLE public.question_set_items RENAME CONSTRAINT dr_question_set_items_question_id_fkey TO question_set_items_question_id_fkey;
+ALTER TABLE public.question_set_items RENAME CONSTRAINT dr_question_set_items_question_set_id_fkey TO question_set_items_question_set_id_fkey;

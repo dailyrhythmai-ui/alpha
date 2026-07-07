@@ -1,0 +1,1 @@
+UPDATE public.agents SET name = 'hugo' WHERE key = 'habit_agent';

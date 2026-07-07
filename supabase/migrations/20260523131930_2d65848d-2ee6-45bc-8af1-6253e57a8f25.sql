@@ -1,0 +1,1 @@
+UPDATE public.question_options SET label = 'Refreshed' WHERE question_id = '08ab8356-106f-4f80-aa04-266bfa87329c' AND value = 'good' AND status = 'active';

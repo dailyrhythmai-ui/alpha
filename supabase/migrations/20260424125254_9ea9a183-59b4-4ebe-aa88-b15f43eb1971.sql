@@ -1,0 +1,1 @@
+ALTER TABLE public.agents ALTER COLUMN channels SET DEFAULT ARRAY['in_app']::text[];

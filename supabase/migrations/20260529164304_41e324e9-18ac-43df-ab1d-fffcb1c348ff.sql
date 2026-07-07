@@ -1,0 +1,1 @@
+UPDATE public.question_definitions SET prompt = 'What''s your weight goal?' WHERE key = 'onb_nutrition_goal';

@@ -1,0 +1,1 @@
+UPDATE public.support_routines SET agent_key = 'support_agent', updated_at = now() WHERE routine_key = 'daily_checkin' AND agent_key = 'main_agent';

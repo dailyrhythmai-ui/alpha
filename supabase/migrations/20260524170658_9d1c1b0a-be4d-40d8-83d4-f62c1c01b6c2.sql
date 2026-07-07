@@ -1,0 +1,1 @@
+UPDATE public.agents SET name = 'medi' WHERE key = 'meditation_agent';

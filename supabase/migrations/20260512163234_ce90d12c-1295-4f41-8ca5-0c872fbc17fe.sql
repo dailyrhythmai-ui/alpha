@@ -1,0 +1,1 @@
+ALTER TABLE public.analytics_mappings DROP COLUMN IF EXISTS support_routine_key;

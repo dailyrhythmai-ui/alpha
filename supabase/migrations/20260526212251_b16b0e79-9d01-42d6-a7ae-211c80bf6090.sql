@@ -1,0 +1,1 @@
+ALTER TABLE public.user_preferences DROP CONSTRAINT IF EXISTS dr_user_preferences_source_check;

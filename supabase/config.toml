@@ -1,0 +1,19 @@
+project_id = "aqgrxeijbbpicjtylzfr"
+
+[functions.outbound-agent]
+verify_jwt = false
+
+[functions.routine-trigger]
+verify_jwt = false
+
+[functions.analytics-cron]
+verify_jwt = false
+
+[functions.notification-retry]
+verify_jwt = false
+
+[functions.analytics-refresh]
+verify_jwt = false
+
+[functions.notification-planner]
+verify_jwt = false

@@ -1,0 +1,1 @@
+UPDATE public.question_options SET status='archived', updated_at=now() WHERE value='other' AND status='active' AND question_id IN (SELECT id FROM public.question_definitions WHERE key='prg_meditation_technique');
